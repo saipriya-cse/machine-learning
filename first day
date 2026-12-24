@@ -1,0 +1,5 @@
+import matplotlib.pyplot as plt
+subject=["python","java","english","maths"]
+student=[10,20,30,40]
+plt.pie(subject,labels=student,autopct="%1.0f%%")
+plt.show()
